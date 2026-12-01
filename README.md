@@ -4,6 +4,7 @@
 # Reusable Latent Reward Interfaces for Diffusion Alignment
 
 [![Conference](https://img.shields.io/badge/AAAI-2027-blue.svg)](https://aaai.org/)
+[![Project Page](https://img.shields.io/badge/Project-Page-0099CC.svg)](https://yuwei-frank.github.io/latent-reward/)
 [![Status](https://img.shields.io/badge/Code-Release%20Soon-orange.svg)](#)
 
 </div>
